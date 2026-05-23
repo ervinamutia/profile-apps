@@ -1,0 +1,1 @@
+console.log('belom ngapa ngapain anying');
